@@ -1,71 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Hobbies - Nurul Aina Afza</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hobbies — Nurul Aina Afza</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous" defer></script>
 </head>
 <body>
 
-  <!-- HEADER -->
-  <div class="header">✨ My Hobbies ✨</div>
-
-  <div class="container">
-
-    <!-- LEFT SECTION -->
-    <div class="left-section">
-      <img src="gambar.jpg" alt="Profile Photo" class="profile-img glow-img">
-
-      <h2>Nurul Aina Afza</h2>
-      <p class="subtitle">Information Technology Student<br>School of Computing, UUM</p>
-
-      <div class="button-box">
-        <a href="index.html" class="nav-btn">Home</a>
-        <a href="contact.html" class="nav-btn">Contact</a>
+  <header class="header-banner">
+    <div class="header-top">
+      <div class="brand">
+        <div class="logo">NA</div>
+        <div>
+          <div class="title">Nurul Aina Afza</div>
+          <div class="subtitle">Personal Resume</div>
+        </div>
       </div>
-
-      <div class="social-icons">
-        <a href="https://www.instagram.com/aina.afzaa" target="_blank"><i class="fab fa-instagram"></i></a>
-        <a href="https://www.tiktok.com/@ainaafza" target="_blank"><i class="fab fa-tiktok"></i></a>
+      <div style="display:flex;gap:12px;align-items:center">
+        <a class="github" href="https://github.com/AINAAFZA03" target="_blank" style="color:#ffd57a;font-weight:700">GitHub</a>
       </div>
     </div>
+  </header>
 
-    <!-- RIGHT SECTION -->
-    <div class="right-section">
-
-      <h1>My Hobbies</h1>
-
-      <div class="hobbies-grid">
-
-        <div class="hobby-box">
-          <img src="novel.jpg" alt="Reading Novel">
-          <h3>Reading Novel</h3>
+  <div class="top-profile">
+    <div class="profile-card">
+      <div class="profile-avatar-wrap">
+        <img src="gambar.jpg" alt="profile" class="profile-img" />
+        <div class="profile-info">
+          <div class="profile-name">Nurul Aina Afza</div>
+          <div class="profile-program">Final Year — Bachelor of Information Technology</div>
+          <div class="profile-actions">
+            <a href="index.html" class="btn btn-muted">Home</a>
+            <a href="hobbies.html" class="btn btn-solid">Hobbies</a>
+            <a href="contact.html" class="btn btn-muted">Contact</a>
+          </div>
         </div>
-
-        <div class="hobby-box">
-          <img src="badminton.jpg" alt="Playing Badminton">
-          <h3>Playing Badminton</h3>
-        </div>
-
-        <div class="hobby-box">
-          <img src="canva.jpg" alt="Graphic Designing">
-          <h3>Graphic Designing (Canva)</h3>
-        </div>
-
-        <div class="hobby-box">
-          <img src="netflix.jpg" alt="Watching Movies">
-          <h3>Watching Movies</h3>
-        </div>
-
       </div>
     </div>
   </div>
 
-  <footer>
-    © 2025 | Designed by Nurul Aina Afza · <a href="https://github.com/AINAAFZA03" target="_blank">My GitHub</a>
-  </footer>
+  <main class="main-content">
+    <section class="section">
+      <h2>My Hobbies</h2>
+      <div class="hobbies-grid">
+        <div class="hobby-card"><img src="novel.jpg" alt="Reading"><h3>Reading Novel</h3></div>
+        <div class="hobby-card"><img src="badminton.jpg" alt="Badminton"><h3>Playing Badminton</h3></div>
+        <div class="hobby-card"><img src="canva.jpg" alt="Canva"><h3>Graphic Designing (Canva)</h3></div>
+        <div class="hobby-card"><img src="netflix.jpg" alt="Netflix"><h3>Watching Movies</h3></div>
+      </div>
+    </section>
+  </main>
 
+  <footer class="footer">© 2025 • Nurul Aina Afza • <a href="https://github.com/AINAAFZA03" target="_blank">GitHub</a></footer>
+  <script src="script.js"></script>
 </body>
 </html>
